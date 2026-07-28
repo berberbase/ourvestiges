@@ -1,0 +1,14 @@
+# Do not add local user data, credentials, or generated recovery kits.
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+auth.json
+secrets/
+vault/
+recovery-kit/
+*.enc

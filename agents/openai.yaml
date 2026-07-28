@@ -1,0 +1,4 @@
+interface:
+  display_name: "Our Vestiges"
+  short_description: "Safe, guided work recovery"
+  default_prompt: "Use $ourvestiges to create a safe, easy-to-handover continuity plan."
